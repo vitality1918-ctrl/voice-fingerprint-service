@@ -1,0 +1,17 @@
+fastapi==0.110.0
+uvicorn==0.27.1
+
+numpy==1.26.4
+scipy==1.11.1
+soundfile==0.13.1
+librosa==0.10.2
+
+torch==2.1.2
+torchaudio==2.1.2
+
+speechbrain==0.5.16
+huggingface_hub==0.19.4
+
+webrtcvad==2.0.10
+requests==2.32.0
+python-multipart==0.0.6

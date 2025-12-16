@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# Runtime artifacts
+*.log
+*.tmp
+
+# HF / ML cache
+.cache/
+.cache_huggingface/
+huggingface/
+
+# Optional: large raw data (если нужно оставить — уберите)
+# data/raw/
+
